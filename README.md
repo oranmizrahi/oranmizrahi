@@ -22,6 +22,11 @@ I run Kubernetes platforms and cloud infrastructure on Azure and GCP. I deliver 
 | **Security** | Trivy, Semgrep, Azure Key Vault, OIDC, Squid |
 | **Scripting** | Python, Bash, PowerShell |
 
+### Open source
+
+- [friendly-snippets](https://github.com/rafamadriz/friendly-snippets/pull/461) · extended the Docker Compose snippets
+- [codex-multi-auth](https://github.com/ndycode/codex-multi-auth/pull/500) · added a launcher with a status line
+
 ### Certifications
 
 AWS Certified Cloud Practitioner · VMware Certified Professional 6.5
