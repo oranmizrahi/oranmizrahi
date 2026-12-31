@@ -16,13 +16,6 @@
 
 I run Kubernetes platforms and cloud infrastructure on Azure and GCP. I deliver with GitOps, provision with Terraform, and care most about security and cloud cost.
 
-### What I work on
-
-- **Kubernetes platforms** with high availability, GitOps delivery and tested failover
-- **Shift-left pipelines** that scan code, dependencies and secrets on every pull request
-- **Network-isolated environments** with allowlist proxies and private package mirrors
-- **Cloud cost** by finding waste and moving old workloads to serverless
-
 ## My tools ⚙️
 
 <table>
@@ -95,9 +88,5 @@ I run Kubernetes platforms and cloud infrastructure on Azure and GCP. I deliver 
     </td>
   </tr>
 </table>
-
-### Certifications
-
-AWS Certified Cloud Practitioner · VMware Certified Professional 6.5
 
 <img alt="dino.gif" src="https://github.com/saadeghi/saadeghi/raw/master/dino.gif">
